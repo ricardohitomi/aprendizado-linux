@@ -1,0 +1,15 @@
+1. Criar o arquivo:
+nano calculadora.sh
+
+2. Dar permissao de execucao:
+chmod +x calculadora.sh
+
+3. Configurar as permissoes:
+chmod 744 calculadora.sh
+
+4. Conferir as permissoes:
+ls -l calculadora.sh
+
+5. Executar a calculadora:
+./calculadora.sh
+
