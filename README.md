@@ -1,3 +1,4 @@
+
 # Aprendizado Linux
 
 Este repositório reúne meus estudos e exercícios práticos de Linux durante minha formação em Análise de Dados.
@@ -21,3 +22,6 @@ Este repositório reúne meus estudos e exercícios práticos de Linux durante m
 ## Objetivo
 
 Registrar minha evolução nos estudos de Linux e construir meu portfólio na área de Análise de Dados.
+
+
+
