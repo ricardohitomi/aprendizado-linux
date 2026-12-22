@@ -1,3 +1,4 @@
 Meu primeiro teste utilizando o GitHub Desktop.
 Estou aprendendo a controlar versões dos meus projetos.
 Estou aprendendo a trabalhar com ramificações (Branches) no Git.
+Estou praticando a criação de um Pull Request pelo GitHub.
